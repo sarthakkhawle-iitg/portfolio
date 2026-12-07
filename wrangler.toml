@@ -1,6 +1,10 @@
-name = "sarthak-portfolio-api"
+name = "sarthak-portfolio"
 main = "worker/index.ts"
 compatibility_date = "2026-01-01"
+
+[assets]
+directory = "./dist"
+run_worker_first = ["/api/*"]
 
 [vars]
 GEMINI_MODEL = "gemini-3.5-flash-lite"
