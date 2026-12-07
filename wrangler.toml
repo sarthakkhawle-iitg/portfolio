@@ -1,0 +1,6 @@
+name = "sarthak-portfolio-api"
+main = "worker/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash-lite"
