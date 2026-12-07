@@ -53,7 +53,7 @@ export function MathMagicPuzzle() {
           <div>
             <h2 className="text-base font-semibold tracking-tight">Maths Magic: 7-Step Mind Reader</h2>
             <p className="text-xs text-zinc-500 dark:text-zinc-400">
-              Think of any whole number from 1 to {MAX_NUMBER} — I&apos;ll guess it in {BIT_COUNT} Yes/No clicks.
+              Think of any whole number from 1 to {MAX_NUMBER} and I&apos;ll guess it in {BIT_COUNT} Yes/No clicks.
             </p>
           </div>
         </div>
@@ -142,7 +142,7 @@ export function MathMagicPuzzle() {
             </div>
             {mask === 0 && (
               <p className="mt-2 text-xs text-zinc-600 dark:text-zinc-400">
-                Looks like you clicked &ldquo;No&rdquo; on every card—so either you picked 0 or skipped one!
+                Looks like you clicked &ldquo;No&rdquo; on every card, so either you picked 0 or skipped one!
               </p>
             )}
 
@@ -168,7 +168,7 @@ export function MathMagicPuzzle() {
 
           {showMath && (
             <div className="rounded-xl border border-zinc-200/80 bg-zinc-50/80 p-4 text-sm leading-relaxed text-zinc-600 dark:border-zinc-800/80 dark:bg-zinc-950/60 dark:text-zinc-300">
-              Every integer from 1 to {MAX_NUMBER} has a unique 7-bit binary representation. Each card simply lists all numbers (up to {MAX_NUMBER}) whose corresponding bit (<span className="font-mono">1, 2, 4, 8, 16, 32, 64</span>) is <span className="font-mono">1</span>. Clicking &ldquo;Yes&rdquo; adds that card&apos;s power of 2—reconstructing your number bit by bit!
+              Every integer from 1 to {MAX_NUMBER} has a unique 7-bit binary representation. Each card simply lists all numbers (up to {MAX_NUMBER}) whose corresponding bit (<span className="font-mono">1, 2, 4, 8, 16, 32, 64</span>) is <span className="font-mono">1</span>. Clicking &ldquo;Yes&rdquo; adds that card&apos;s power of 2, reconstructing your number bit by bit!
             </div>
           )}
         </div>
