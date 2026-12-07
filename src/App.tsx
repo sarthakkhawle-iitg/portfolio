@@ -78,14 +78,14 @@ export default function App() {
             <a href="#puzzle" className="hidden transition-colors hover:text-zinc-950 sm:inline dark:hover:text-zinc-100">
               Maths Magic
             </a>
+            <a href="#ask-ai" className="transition-colors hover:text-zinc-950 dark:hover:text-zinc-100">
+              Ask AI
+            </a>
             <a href="#projects" className="transition-colors hover:text-zinc-950 dark:hover:text-zinc-100">
               Projects
             </a>
             <a href="#highlights" className="transition-colors hover:text-zinc-950 dark:hover:text-zinc-100">
               Highlights
-            </a>
-            <a href="#ask-ai" className="transition-colors hover:text-zinc-950 dark:hover:text-zinc-100">
-              Ask AI
             </a>
             <a
               href={PROFILE.links.resume}
@@ -177,6 +177,11 @@ export default function App() {
         {/* Interactive Maths Magic Puzzle */}
         <section id="puzzle" className="mb-16 scroll-mt-20">
           <MathMagicPuzzle />
+        </section>
+
+        {/* Ask Sarthak's AI */}
+        <section id="ask-ai" className="mb-16 scroll-mt-20">
+          <AskSarthakAI />
         </section>
 
         {/* Projects Bento Grid */}
@@ -324,11 +329,6 @@ export default function App() {
               ))}
             </div>
           </div>
-        </section>
-
-        {/* Ask Sarthak's AI */}
-        <section id="ask-ai" className="mt-16 scroll-mt-20">
-          <AskSarthakAI />
         </section>
 
         {/* Simple Footer */}

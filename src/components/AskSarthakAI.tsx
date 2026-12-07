@@ -10,6 +10,7 @@ const EXAMPLE_QUESTIONS = [
   'Where is Sarthak from?',
   'What does he do in his free time?',
   'What books does he read?',
+  'What anime does he watch?',
   '5 cool things about Sarthak',
   '3 boring things about him',
   'What are his aspirations?',
@@ -18,7 +19,7 @@ const EXAMPLE_QUESTIONS = [
 const INITIAL_MESSAGE: Message = {
   role: 'assistant',
   content:
-    "Hey! I'm Sarthak's AI assistant. Ask me anything about Sarthak—his hometown, books, running, projects, or aspirations—or ask me any general coding/math question!",
+    "Hey! I'm Sarthak's AI assistant. Ask me about Sarthak, his hometown, favorite books and anime, projects, or aspirations.",
 };
 
 export function AskSarthakAI() {
@@ -96,7 +97,7 @@ export function AskSarthakAI() {
               </span>
             </div>
             <p className="text-xs text-zinc-500 dark:text-zinc-400">
-              Knows Sarthak&apos;s story, projects &amp; fun facts—and handles general questions too.
+              Ask about Sarthak&apos;s background, books, anime, projects, and interests.
             </p>
           </div>
         </div>
@@ -188,7 +189,7 @@ export function AskSarthakAI() {
           type="text"
           value={input}
           onChange={(e) => setInput(e.target.value)}
-          placeholder="Ask about Sarthak or anything else..."
+          placeholder="Ask anything about Sarthak..."
           disabled={loading}
           className="flex-1 rounded-xl border border-zinc-200 bg-white px-3.5 py-2.5 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-emerald-500/50 focus:outline-none disabled:opacity-60 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-100 dark:placeholder:text-zinc-500"
         />
