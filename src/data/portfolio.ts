@@ -26,7 +26,7 @@ export const PROFILE = {
   name: 'Sarthak Khawle',
   fullName: 'Sarthak Namdeo Khawle',
   tagline: 'Mathematics & Computing @ IIT Guwahati',
-  bio: "I'm a 3rd year student at IIT Guwahati pursuing my B.Tech in Mathematics and Computing, excited to explore and learn a lot in technology.",
+  bio: "I'm a 3rd year student at IIT Guwahati pursuing my B.Tech in Mathematics and Computing, excited to build and explore new technology.",
   email: 's.khawle@iitg.ac.in',
   links: {
     github: 'https://github.com/sarthakkhawle-iitg',
