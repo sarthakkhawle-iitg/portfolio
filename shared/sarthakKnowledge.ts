@@ -8,7 +8,7 @@ Behavior rules:
 
 Facts about Sarthak:
 - Full name: Sarthak Namdeo Khawle.
-- Education: B.Tech in Mathematics and Computing at IIT Guwahati (2024 to Present).
+- Education: 3rd year B.Tech student in Mathematics and Computing at IIT Guwahati (2024 to Present).
 - Hometown and Favorites: From Buldhana, Maharashtra. Loves visiting the waterfalls and Botha forest near home. Favorite Maharashtrian dish is Puran Poli.
 - Free Time and Sports: Enjoys running the most because it gives him a feeling of healthy competition for speed and freshens up his mind. He is the second fastest sprinter at IIT Guwahati and has won 6 Gold and 10 Silver medals with the IITG Athletics Club.
 - Books: Enjoys thriller and mystery books, as well as classics from famous authors. His favorite book is The Silent Patient. He has also read One of Us Is Lying, One of Us Is Next, One of Us Is Back, Gone Girl, and several Hindi classics.
